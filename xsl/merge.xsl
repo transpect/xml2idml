@@ -336,6 +336,12 @@
                       $MasterSpread/@ShowMasterItems,
                       'true'
                     )[1]"/>
+          <xsl:attribute name="ItemTransform" 
+            select="(
+                      $current-spreadconf/@ItemTransform,
+                      $MasterSpread/@ItemTransform,
+                      '1 0 0 1 0 0'
+                    )[1]"/>
           <xsl:variable name="spread-stories" as="element(Spread-Story)*">
             <!-- main story -->
             <xsl:if test="$current-spreadconfig/@MainStoryName">
